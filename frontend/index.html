@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chatbot Sentiment</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Chatbot with Sentiment Analysis</h1>
+    <div id="chatWindow" class="chat-window"></div>
+    <form id="chatForm" class="chat-form">
+      <input type="text" id="chatInput" placeholder="Type a message..." autocomplete="off" required>
+      <button type="submit">Send</button>
+    </form>
+  </div>
+  <!-- Load Socket.IO from CDN for WebSocket demo -->
+  <script src="https://cdn.socket.io/4.7.2/socket.io.min.js" integrity="sha384-GiempVjz5dy7FJFDeIv5jSho5pruQhqMI1IlqHPNldXz8onLbVDUWkGEEN1EIwCX" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>
